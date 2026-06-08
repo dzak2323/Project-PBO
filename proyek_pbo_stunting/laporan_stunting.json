@@ -1,0 +1,23 @@
+{
+  "info_dataset": {
+    "file": "stunting_data.csv",
+    "total_data": 120999,
+    "skipped": 0,
+    "stunting": 33684,
+    "severely_stunting": 19869
+  },
+  "overall": {
+    "total": 120999,
+    "stunting": 33684,
+    "severely_stunting": 19869,
+    "normal": 87315,
+    "stunting_rate": 27.84,
+    "severe_rate": 16.42
+  },
+  "insight": [
+    "Dari 120,999 balita, 27.84% mengalami stunting (33,684 anak).",
+    "Laki-laki (28.64%) vs Perempuan (27.05%). Gender paling rentan: Laki-Laki.",
+    "Kelompok umur paling rentan: 0-12 bulan (stunting rate 31.26%).",
+    "Status gizi terbanyak: 'normal' (67,755 balita / 56.0%)."
+  ]
+}
